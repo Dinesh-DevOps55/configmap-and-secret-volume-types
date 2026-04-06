@@ -30,5 +30,5 @@ spec:
               configMap:
                 name: mosquitto-config-file
             - name: mosquitto-secret
-              secretName:
-                name: mosquitto-secret-file
+              secret:
+                secretName: mosquitto-secret-file
